@@ -36,7 +36,7 @@ export default function Hero() {
         response = [
           { text: '[bio.md]', type: 'system' },
           { text: '---------------------------------------------------------', type: 'muted' },
-          { text: 'Computer Science & IT student focusing on Full Stack Dev.', type: 'info' },
+          { text: 'Computer Science student focusing on Full Stack Dev.', type: 'info' },
           { text: 'Passionate about building scalable backend architectures,', type: 'info' },
           { text: 'practical tools, and system optimization.', type: 'info' },
           { text: 'I like figuring out how things scale, break, and heal.', type: 'info' },

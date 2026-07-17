@@ -46,7 +46,7 @@ export default function About() {
           {/* Main Bio Text */}
           <div className="lg:col-span-6 space-y-6 text-left">
             <p className="text-lg text-gray-300 leading-relaxed font-sans">
-              I am a Computer Science & IT student passionate about bridge-building between academic coursework and robust production systems. Currently pursuing internships, I specialize in full-stack development with a strong emphasis on backend system design.
+              I am a Computer Science student passionate about bridge-building between academic coursework and robust production systems. Currently pursuing internships, I specialize in full-stack development with a strong emphasis on backend system design.
             </p>
             <p className="text-gray-400 leading-relaxed font-sans">
               My structured coursework covers <span className="text-white font-semibold">Software Architecture</span>, <span className="text-white font-semibold">Database Systems</span>, and <span className="text-white font-semibold">Prompt Engineering</span>. Whether designing microservice events using Kafka or tuning indexes in PostgreSQL, I focus on building systems that don't just work, but scale gracefully.

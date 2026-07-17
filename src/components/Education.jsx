@@ -45,13 +45,16 @@ export default function Education() {
               <div className="space-y-2">
                 <div className="font-mono text-xs text-brand-accent flex items-center gap-1">
                   <Calendar className="w-3.5 h-3.5" />
-                  <span>Graduation Target: 2026</span>
+                  <span>Graduation Target: 2027</span>
                 </div>
                 <h3 className="text-lg sm:text-xl font-bold text-white font-mono tracking-tight">
-                  Bachelor of Engineering in Computer Science &amp; IT
+                  Bachelor of Engineering in Computer Science
                 </h3>
                 <p className="text-sm text-gray-400 font-sans">
-                  Mumbai University / Affiliated Institution
+                  D.Y. Patil College Of Engineering and Technology (DYPCET)
+                </p>
+                <p className="text-xs text-gray-500 font-sans mt-0.5">
+                  Affiliated to Shivaji University, Kolhapur
                 </p>
                 
                 {/* GPA Badge */}
