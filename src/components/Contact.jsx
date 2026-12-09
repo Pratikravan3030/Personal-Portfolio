@@ -1,115 +1,107 @@
 import React from 'react';
-import { Mail, Github, Linkedin, Terminal, FileCode } from 'lucide-react';
+import { Mail, Github, Linkedin, FileCode } from 'lucide-react';
 
 export default function Contact() {
   return (
-    <section 
-      id="contact" 
-      className="py-24 border-t border-brand-border/40 relative reveal bg-dot-pattern bg-blend-normal"
-    >
-      <div className="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-brand-accent/5 rounded-full blur-[120px] pointer-events-none"></div>
+    <section id="contact" className="py-20 sm:py-24 border-t border-brand-border/50 relative reveal bg-dot-pattern">
+      <div
+        className="absolute bottom-1/4 left-1/2 -translate-x-1/2 w-96 h-96 bg-brand-accent/5 rounded-full blur-[120px] pointer-events-none"
+        aria-hidden="true"
+      />
 
-      <div className="max-w-4xl mx-auto px-4 sm:px-6 relative z-10">
-        
+      <div className="max-w-4xl mx-auto relative z-10">
         {/* Section Heading */}
         <div className="text-center mb-12">
           <div className="font-mono text-xs text-brand-accent mb-2 inline-flex items-center gap-1.5 justify-center">
-            <span className="text-brand-accent">&gt;</span> 05. CONTACT.conf
+            <span aria-hidden="true">&gt;</span> 08. CONTACT.conf
           </div>
-          <h2 className="text-2xl sm:text-4xl font-extrabold text-white font-mono uppercase tracking-tight text-center">
+          <h2 className="text-2xl sm:text-4xl font-extrabold text-white font-mono uppercase tracking-tight">
             Get In <span className="text-brand-accent">Touch</span>
           </h2>
-          <div className="h-0.5 w-16 bg-brand-accent mt-3 mx-auto"></div>
-          <p className="text-sm text-gray-400 mt-4 max-w-md mx-auto font-sans leading-relaxed">
-            I'm currently seeking Full Stack Developer internships. If you have an opportunity, want to talk systems, or just say hi, feel free to reach out!
+          <div className="h-0.5 w-16 bg-brand-accent mt-3 mx-auto" aria-hidden="true" />
+          <p className="text-sm sm:text-base text-gray-300 mt-4 max-w-lg mx-auto leading-relaxed">
+            Open to software engineering internships and full-stack developer roles. Reach out directly via email, GitHub, or LinkedIn.
           </p>
         </div>
 
-        {/* Code Editor Styled Contact Card */}
-        <div className="w-full bg-brand-card border border-brand-border rounded-lg overflow-hidden shadow-2xl glow-border">
-          
-          {/* Editor Header */}
-          <div className="bg-brand-bg/90 border-b border-brand-border/80 px-4 py-3 flex items-center justify-between">
-            <div className="flex items-center space-x-2">
-              <FileCode className="w-4 h-4 text-brand-accent" />
-              <span className="font-mono text-xs text-gray-400">developer_config.json</span>
+        {/* Code Editor Contact Card */}
+        <div className="w-full card-surface rounded-xl overflow-hidden shadow-2xl">
+          <div className="bg-brand-bg/95 border-b border-brand-border px-4 py-3 flex items-center justify-between">
+            <div className="flex items-center gap-2">
+              <FileCode className="w-4 h-4 text-brand-accent" aria-hidden="true" />
+              <span className="font-mono text-xs text-gray-300">developer_config.json</span>
             </div>
-            <div className="flex space-x-1.5">
-              <span className="w-2.5 h-2.5 rounded-full bg-brand-border"></span>
-              <span className="w-2.5 h-2.5 rounded-full bg-brand-border"></span>
+            <div className="flex space-x-1.5" aria-hidden="true">
+              <span className="w-2.5 h-2.5 rounded-full bg-brand-border" />
+              <span className="w-2.5 h-2.5 rounded-full bg-brand-border" />
             </div>
           </div>
 
-          {/* Editor Body */}
           <div className="p-6 font-mono text-xs sm:text-sm text-left overflow-x-auto select-text leading-relaxed">
-            <div className="text-gray-500">// Configure connectivity variables</div>
-            <div>
-              <span className="text-pink-400">{"{"}</span>
+            <div className="text-gray-400">{'// Direct connectivity endpoints'}</div>
+            <div className="text-pink-300">{'{'}</div>
+            <div className="pl-4">
+              <span className="text-brand-accent">&quot;name&quot;</span>:{' '}
+              <span className="text-amber-200">&quot;Pratik Ravan&quot;</span>,
             </div>
             <div className="pl-4">
-              <span className="text-brand-accent">"name"</span>: <span className="text-yellow-200">"Pratik Ravan"</span>,
+              <span className="text-brand-accent">&quot;role&quot;</span>:{' '}
+              <span className="text-amber-200">&quot;Full Stack Developer &amp; CS Student&quot;</span>,
             </div>
             <div className="pl-4">
-              <span className="text-brand-accent">"role"</span>: <span className="text-yellow-200">"Full Stack Developer"</span>,
+              <span className="text-brand-accent">&quot;graduationTarget&quot;</span>:{' '}
+              <span className="text-amber-200">&quot;2027 (DYPCET)&quot;</span>,
             </div>
             <div className="pl-4">
-              <span className="text-brand-accent">"internshipAvailability"</span>: <span className="text-yellow-200">"Summer / Fall 2026"</span>,
-            </div>
-            <div className="pl-4">
-              <span className="text-brand-accent">"endpoints"</span>: <span className="text-pink-400">{"{"}</span>
+              <span className="text-brand-accent">&quot;endpoints&quot;</span>:{' '}
+              <span className="text-pink-300">{'{'}</span>
             </div>
             <div className="pl-8">
-              <span className="text-brand-accent">"email"</span>: <span className="text-[#00ffd5]">"pratikravan0430@gmail.com"</span>,
+              <span className="text-brand-accent">&quot;email&quot;</span>:{' '}
+              <span className="text-emerald-300">&quot;pratikravan0430@gmail.com&quot;</span>,
             </div>
             <div className="pl-8">
-              <span className="text-brand-accent">"github"</span>: <span className="text-[#00ffd5]">"github.com/Pratikravan3030"</span>,
+              <span className="text-brand-accent">&quot;github&quot;</span>:{' '}
+              <span className="text-emerald-300">&quot;github.com/Pratikravan3030&quot;</span>,
             </div>
             <div className="pl-8">
-              <span className="text-brand-accent">"linkedin"</span>: <span className="text-[#00ffd5]">"linkedin.com/in/pratik-ravan-ba5a34348"</span>
+              <span className="text-brand-accent">&quot;linkedin&quot;</span>:{' '}
+              <span className="text-emerald-300">&quot;linkedin.com/in/pratik-ravan-ba5a34348&quot;</span>
             </div>
-            <div className="pl-4">
-              <span className="text-pink-400">{"}"}</span>
-            </div>
-            <div>
-              <span className="text-pink-400">{"}"}</span>
-            </div>
+            <div className="pl-4 text-pink-300">{'}'}</div>
+            <div className="text-pink-300">{'}'}</div>
           </div>
 
-          {/* Interaction Bar */}
-          <div className="p-4 bg-brand-bg/60 border-t border-brand-border/80 flex flex-wrap justify-center gap-4">
-            
-            <a 
+          <div className="p-4 sm:p-5 bg-brand-bg/75 border-t border-brand-border flex flex-wrap justify-center gap-3">
+            <a
               href="mailto:pratikravan0430@gmail.com"
-              className="px-4 py-2.5 rounded border border-brand-border bg-brand-card hover:border-brand-accent hover:text-brand-accent flex items-center gap-2 font-mono text-xs transition-all duration-300 hover:shadow-[0_0_10px_rgba(0,243,255,0.1)]"
+              className="min-h-[44px] px-5 py-2.5 rounded-md bg-brand-accent hover:bg-brand-accent-dim text-[#05070c] font-mono text-xs font-bold inline-flex items-center gap-2 transition-colors"
             >
-              <Mail className="w-4 h-4 text-brand-accent" />
+              <Mail className="w-4 h-4" aria-hidden="true" />
               <span>Send Email</span>
             </a>
 
-            <a 
+            <a
               href="https://github.com/Pratikravan3030"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2.5 rounded border border-brand-border bg-brand-card hover:border-brand-accent hover:text-brand-accent flex items-center gap-2 font-mono text-xs transition-all duration-300 hover:shadow-[0_0_10px_rgba(0,243,255,0.1)]"
+              className="min-h-[44px] px-5 py-2.5 rounded-md border border-brand-border bg-brand-card hover:border-brand-accent text-gray-200 hover:text-brand-accent font-mono text-xs inline-flex items-center gap-2 transition-colors"
             >
-              <Github className="w-4 h-4 text-brand-accent" />
+              <Github className="w-4 h-4 text-brand-accent" aria-hidden="true" />
               <span>GitHub</span>
             </a>
 
-            <a 
+            <a
               href="https://www.linkedin.com/in/pratik-ravan-ba5a34348"
               target="_blank"
               rel="noopener noreferrer"
-              className="px-4 py-2.5 rounded border border-brand-border bg-brand-card hover:border-brand-accent hover:text-brand-accent flex items-center gap-2 font-mono text-xs transition-all duration-300 hover:shadow-[0_0_10px_rgba(0,243,255,0.1)]"
+              className="min-h-[44px] px-5 py-2.5 rounded-md border border-brand-border bg-brand-card hover:border-brand-accent text-gray-200 hover:text-brand-accent font-mono text-xs inline-flex items-center gap-2 transition-colors"
             >
-              <Linkedin className="w-4 h-4 text-brand-accent" />
+              <Linkedin className="w-4 h-4 text-brand-accent" aria-hidden="true" />
               <span>LinkedIn</span>
             </a>
-
           </div>
-
         </div>
-
       </div>
     </section>
   );
